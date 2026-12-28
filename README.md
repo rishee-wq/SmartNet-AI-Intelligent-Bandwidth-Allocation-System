@@ -35,7 +35,10 @@ Dashboard:
 cd web
 npm install
 npm run dev
+npm run server   # optional: live WiFi readings, Windows only
 ```
+
+Sign-in uses Supabase. Create a project, run `web/schema.sql` in it, then copy `web/.env.example` to `web/.env` and fill in your project's values.
 
 ## Project layout
 
@@ -49,6 +52,6 @@ npm run dev
 
 ## Built with
 
-Python, scikit-learn, Cisco IOS, Packet Tracer, React, Recharts
+Python, scikit-learn, Cisco IOS, Packet Tracer, React, Recharts, Supabase
 
 Made by [Rishee Sharma](https://rishee-sharma.vercel.app) for academic and research use.
